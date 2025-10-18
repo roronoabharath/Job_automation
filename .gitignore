@@ -1,0 +1,11 @@
+# Virtual environment
+venv/
+
+# Credentials / sensitive info
+credentials.json
+
+# Excel outputs
+*.xlsx
+
+# Python cache
+__pycache__/
